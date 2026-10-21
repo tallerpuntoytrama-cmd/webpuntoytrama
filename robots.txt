@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /_preview/
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://www.tallerpuntoytrama.com.ar/sitemap.xml
