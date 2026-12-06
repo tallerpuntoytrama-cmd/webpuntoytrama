@@ -28,6 +28,7 @@
 <link rel="preload" href="assets/fonts/Recoleta-Black.otf" as="font" type="font/otf" crossorigin>
 <link rel="preload" href="assets/fonts/Recoleta-Bold.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="colonia.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -145,6 +146,9 @@
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
+    <filter id="colonia-cool" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values=".97 0 0 0 0  0 .995 0 0 0  0 0 1.04 0 0  0 0 0 1 0"/>
+    </filter>
     <filter id="riso-grain">
       <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="2" seed="4" stitchTiles="stitch" result="n"/>
       <feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G"/>
@@ -165,11 +169,12 @@
     <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" data-od-id="button-1">
       <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span> Menú
     </button>
-    <nav class="navigation" id="navigation" aria-label="Navegación principal" data-od-id="nav-1">
+    <nav class="navigation navigation--colonia" id="navigation" aria-label="Navegación principal" data-od-id="nav-1">
       <a href="#talleres" data-od-id="a-3">Talleres</a>
       <a href="#como-aprendemos" data-od-id="a-4">Cómo aprendemos</a>
       <a href="#equipo" data-od-id="a-5">Equipo</a>
       <a href="workshops/" data-od-id="a-6">Workshops</a>
+      <a class="colonia-nav" href="colonia-artistica/">Colonia artística</a>
       <a class="nav-cta" href="https://wa.me/5491154906108?text=Hola%2C%20quiero%20hablar%20con%20Punto%20y%20Trama.%20%C2%BFMe%20orientan%3F" data-od-id="a-7">Hablemos <span class="arrow" aria-hidden="true">↗</span></a>
     </nav>
   </div>
@@ -388,6 +393,20 @@
         <h3 data-od-id="h3-15">Cerámica &amp; Vino</h3>
         <p>Un encuentro para mayores de 18 años, sin experiencia previa. Modelás una pieza con acompañamiento docente y la retirás terminada después del secado, horneado y esmaltado.</p>
         <a class="link" href="workshops/" data-od-id="a-16">Conocé los workshops <span class="arrow" aria-hidden="true">↗</span></a>
+        <article class="colonia-teaser" aria-labelledby="colonia-teaser-title">
+          <div class="colonia-teaser-grid">
+            <div>
+              <span class="colonia-home-date">Verano 2027 · De 5 a 12 años</span>
+              <h3 id="colonia-teaser-title">Colonia artística de verano</h3>
+              <p>¡Un verano para crear, jugar y compartir! Mañanas de artes visuales, cerámica, yoga y juegos. Segunda quincena de enero y durante febrero, de 9:00 a 12:00 h.</p>
+            </div>
+            <img src="assets/colonia/artes.webp" width="477" height="395" alt="Collage de papel con pincel, paleta y una flor pintada." loading="lazy" decoding="async">
+          </div>
+          <div class="colonia-teaser-actions">
+            <a class="link" href="colonia-artistica/">Conocé la colonia artística <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="btn-quiet" href="https://wa.me/5491154906108?text=%C2%A1Hola%21%20Quer%C3%ADa%20consultar%20por%20la%20Colonia%20Art%C3%ADstica%20de%20Verano%20de%20Punto%20y%20Trama.%20%C2%BFMe%20cuentan%20c%C3%B3mo%20puedo%20inscribirme%3F">Consultar disponibilidad</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
